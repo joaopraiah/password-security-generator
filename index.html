@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gerador de Senhas Seguras</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main class="container">
+    <div class="lang-switch">
+        <button id="langToggle" title="Mudar idioma">🇧🇷 / 🇺🇸</button>
+      </div>      
+<h1>Gerador de Senhas Seguras</h1>
+
+
+<section class="card">
+<label for="output">Senha gerada</label>
+<div class="output-row">
+<input id="output" readonly aria-label="Senha gerada" />
+<button id="copyBtn" title="Copiar">Copiar</button>
+</div>
+
+
+<div class="controls">
+<div class="control">
+<label for="length">Tamanho: <span id="lengthValue">16</span></label>
+<input id="length" type="range" min="4" max="64" value="16">
+</div>
+
+
+<div class="checkboxes">
+<label><input type="checkbox" id="upper" checked> Maiúsculas (A-Z)</label>
+<label><input type="checkbox" id="lower" checked> Minúsculas (a-z)</label>
+<label><input type="checkbox" id="numbers" checked> Números (0-9)</label>
+<label><input type="checkbox" id="symbols" checked> Símbolos (!@#$...)</label>
+<label><input type="checkbox" id="excludeAmbiguous"> Excluir caracteres ambíguos (l, 1, O, 0)</label>
+</div>
+
+
+<div class="actions">
+<button id="generateBtn">Gerar Senha</button>
+<button id="saveBtn">Baixar .txt</button>
+</div>
+
+
+<div class="strength">
+<label>Força:</label>
+<meter id="strengthMeter" min="0" max="4" low="1" high="3" optimum="4" value="0"></meter>
+<span id="strengthText">—</span>
+</div>
+
+
+</div>
+
+
+<details class="info">
+<summary>Informações</summary>
+<p>Gera senhas fortes aleatórias. Combine maiúsculas, minúsculas, números e símbolos para maior segurança.</p>
+</details>
+</section>
+
+
+<footer>
+<small>Feito por João Praia • Projeto: Gerador de Senhas Seguras</small>
+</footer>
+</main>
+
+
+<script src="js/app.js"></script>
+</body>
+</html>
